@@ -40,12 +40,11 @@
     "require-dev": {
         "aaemnnosttv/wp-sqlite-db": "^1.0",
         "koodimonni/composer-dropin-installer": "^1.2",
-        "roave/security-advisories": "dev-master",
         "roots/bedrock": "^1.8",
         "wp-cli/entity-command": "^1 || ^2 || ^3",
         "wp-cli/eval-command": "^1 || ^2 || ^3",
         "wp-cli/scaffold-package-command": "^2 || ^3",
-        "wp-cli/wp-cli-tests": "^3.0.15"
+        "wp-cli/wp-cli-tests": "^5"
     },
     "scripts": {
         "behat": "behat",
@@ -82,13 +81,8 @@
             "roots/wordpress-core-installer": true,
             "dealerdirect/phpcodesniffer-composer-installer": true,
             "koodimonni/composer-dropin-installer": true
-        },
-        "policy": {
-            "advisories": {
-                "ignore": [
-                    "wp-coding-standards/wpcs"
-                ]
-            }
         }
-    }
+    },
+    "minimum-stability": "dev",
+    "prefer-stable": true
 }
