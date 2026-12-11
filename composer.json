@@ -85,12 +85,9 @@
         },
         "policy": {
             "advisories": {
-                "ignore": {
-                    "wp-coding-standards/wpcs": {
-                        "on-block": false,
-                        "reason": "Dev-only PHPCS ruleset required by wp-cli/wp-cli-tests 3.x; never installed for package consumers, not reachable in production."
-                    }
-                }
+                "ignore": [
+                    "wp-coding-standards/wpcs"
+                ]
             }
         }
     }
