@@ -47,7 +47,7 @@
         "wp-cli/wp-cli-tests": "^5"
     },
     "scripts": {
-        "behat": "behat",
+        "behat": "run-behat-tests",
         "update-readme": "wp scaffold package-readme . --force"
     },
     "extra": {
