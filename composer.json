@@ -82,6 +82,16 @@
             "roots/wordpress-core-installer": true,
             "dealerdirect/phpcodesniffer-composer-installer": true,
             "koodimonni/composer-dropin-installer": true
+        },
+        "policy": {
+            "advisories": {
+                "ignore": {
+                    "wp-coding-standards/wpcs": {
+                        "on-block": false,
+                        "reason": "Dev-only PHPCS ruleset required by wp-cli/wp-cli-tests 3.x; never installed for package consumers, not reachable in production."
+                    }
+                }
+            }
         }
     }
 }
