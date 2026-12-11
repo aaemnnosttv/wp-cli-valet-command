@@ -2,6 +2,8 @@
 
 namespace WP_CLI_Valet\Tests\Context;
 
+use Behat\Step\Given;
+use Behat\Step\Then;
 use Exception;
 use WP_CLI\Process;
 
@@ -10,6 +12,7 @@ class FeatureContext extends \WP_CLI\Tests\Context\FeatureContext
     /**
      * @Given /^a random string as \{(\w+)\}$/
      */
+    #[Given( '/^a random string as \{(\w+)\}$/' )]
     public function aRandomStringAs($name)
     {
         $this->variables[$name] = substr(uniqid('v'), 0, 8); // ensure the string starts with a letter
@@ -18,6 +21,7 @@ class FeatureContext extends \WP_CLI\Tests\Context\FeatureContext
     /**
      * @Given /^a random project name as \{(\w+)\}$/
      */
+    #[Given( '/^a random project name as \{(\w+)\}$/' )]
     public function aRandomProjectNameAs($name)
     {
         $this->variables[$name] = uniqid('valet-test-');
@@ -26,6 +30,7 @@ class FeatureContext extends \WP_CLI\Tests\Context\FeatureContext
     /**
      * @Then /^the ([^\s]+) database should( not)? exist$/
      */
+    #[Then( '/^the ([^\s]+) database should( not)? exist$/' )]
     public function theGivenDatabaseShouldNotExist($database_name, $should_not_exist = false) {
         $database_name = $this->replace_variables($database_name);
 
