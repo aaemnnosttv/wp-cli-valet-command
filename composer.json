@@ -80,7 +80,8 @@
             "composer/installers": true,
             "roots/wordpress-core-installer": true,
             "dealerdirect/phpcodesniffer-composer-installer": true,
-            "koodimonni/composer-dropin-installer": true
+            "koodimonni/composer-dropin-installer": true,
+            "phpstan/extension-installer": true
         }
     },
     "minimum-stability": "dev",
